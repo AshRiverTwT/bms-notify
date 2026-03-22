@@ -14,6 +14,7 @@ PowerShell watcher for a specific BookMyShow movie, date, and cinema.
 ## Files
 
 - `watch-bookmyshow.ps1` - watcher script
+- `watch-bookmyshow-console.ps1` - small output window with stop button
 - `bms.config.example.json` - config template
 
 ## Setup
@@ -39,6 +40,12 @@ If both `venuePattern` and `venueCode` are set, both must match.
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\watch-bookmyshow.ps1 -ConfigPath .\bms.config.json
 ```
+
+Double-click launchers:
+
+- [`start-bookmyshow-watcher.cmd`](/D:/kodeks/start-bookmyshow-watcher.cmd) starts the watcher from Explorer.
+- [`start-bookmyshow-watcher-hidden.vbs`](/D:/kodeks/start-bookmyshow-watcher-hidden.vbs) starts it hidden with no visible terminal window.
+- [`start-bookmyshow-console.vbs`](/D:/kodeks/start-bookmyshow-console.vbs) opens a small watcher window with live output and a `Stop Looking` button.
 
 Single check:
 
