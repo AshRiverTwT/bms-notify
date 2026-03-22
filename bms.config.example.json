@@ -1,0 +1,26 @@
+{
+  "watchMode": "browser",
+  "movieLabel": "Project Hail Mary",
+  "eventCode": "ET00492371",
+  "regionCode": "HYD",
+  "dateCode": "20260327",
+  "venuePattern": "Allu Cinemas",
+  "venueCode": "",
+  "pollIntervalSeconds": 30,
+  "bookingPageUrl": "https://in.bookmyshow.com/movies/hyderabad/project-hail-mary/buytickets/ET00492371/20260327",
+  "openBookingPageOnMatch": true,
+  "stopAfterFirstAlert": true,
+  "repeatAlertsForSameMatch": false,
+  "ntfy": {
+    "enabled": false,
+    "server": "https://ntfy.sh",
+    "topic": "replace-with-your-private-topic",
+    "token": ""
+  },
+  "webhook": {
+    "enabled": false,
+    "url": ""
+  },
+  "stateFile": ".\\.state\\bms-state.json",
+  "logFile": ".\\logs\\bms.log"
+}

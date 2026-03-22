@@ -1,0 +1,4 @@
+.edge-bms-profile/
+.state/
+logs/
+bms.config.json
